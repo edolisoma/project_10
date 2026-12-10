@@ -27,7 +27,7 @@ int main() {
         "Инженерная графика в КОМПАС-3D"
     };
 
-    string linkUrl = "https://github.com";
+    string linkUrl = "https://github.com/edolisoma";
     string linkText = "Мой профиль на GitHub";
 
     ofstream html("index.html");
