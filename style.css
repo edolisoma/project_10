@@ -1,0 +1,36 @@
+body {
+    background-color: #fdfbf7;
+    font-family: Times New Roman,Times, serif; 
+    margin: 25px; 
+}
+
+h1 {
+    color: rgb(211, 22, 22); 
+    font-size: 30px;
+}
+
+h2 {
+    color: navy;
+    font-size: 22px;
+}
+
+p, li {
+    color: black;
+    font-size: 18px;
+}
+
+ul {
+    list-style: none;
+    padding-left: 10px;
+}
+
+img {
+    width: 350px;
+    border: 2px solid black;
+}
+
+
+a {
+    color: blue;
+    font-size: 18px;
+}
